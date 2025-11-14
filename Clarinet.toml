@@ -1,0 +1,23 @@
+[project]
+name = "vector-dominion-protocol"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+cache_dir = "/home/runner/workspace/vector-dominion-protocol/./.requirements"
+boot_contracts = ["pox", "costs-v2", "bns"]
+[contracts.vector-dominion-protocol]
+path = "contracts/vector-dominion-protocol.clar"
+
+[repl]
+costs_version = 2
+parser_version = 2
+
+[repl.analysis]
+passes = ["check_checker"]
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
